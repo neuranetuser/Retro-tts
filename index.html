@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Retro Cinema TTS</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Spectral+SC:wght@400;700&family=VT323&display=swap" rel="stylesheet">
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              maroon: '#5c2239',
+              gold: '#e7c57a',
+              'black-velvet': '#111010',
+              emerald: '#56ffc6',
+              'theater-red': '#d62a50',
+            },
+            fontFamily: {
+              bebas: ['"Bebas Neue"', 'sans-serif'],
+              spectral: ['"Spectral SC"', 'serif'],
+              vt323: ['"VT323"', 'monospace'],
+            },
+            animation: {
+              'spin-slow': 'spin 3s linear infinite',
+              'flicker': 'flicker 2s infinite',
+            },
+            keyframes: {
+              flicker: {
+                '0%, 19.999%, 22%, 62.999%, 64%, 64.999%, 70%, 100%': { opacity: 0.99, filter: 'drop-shadow(0 0 1px rgba(255, 255, 255, 1)) drop-shadow(0 0 10px rgba(255, 255, 255, 1)) drop-shadow(0 0 15px rgba(255, 255, 255, 1))' },
+                '20%, 21.999%, 63%, 63.999%, 65%, 69.999%': { opacity: 0.4, filter: 'none' },
+              },
+            }
+          }
+        }
+      }
+    </script>
+    <style>
+      body {
+        background-color: #111010;
+        overflow-x: hidden;
+      }
+      /* Custom Scrollbar for that vintage feel */
+      ::-webkit-scrollbar {
+        width: 10px;
+      }
+      ::-webkit-scrollbar-track {
+        background: #111010; 
+      }
+      ::-webkit-scrollbar-thumb {
+        background: #5c2239; 
+        border: 1px solid #e7c57a;
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        background: #d62a50; 
+      }
+
+      .text-shadow-glow {
+        text-shadow: 0 0 10px #d62a50, 0 0 20px #d62a50;
+      }
+      
+      .text-shadow-gold {
+        text-shadow: 1px 1px 0px #000;
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "lucide-react": "https://aistudiocdn.com/lucide-react@^0.554.0",
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.30.0"
+  }
+}
+</script>
+</head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>
